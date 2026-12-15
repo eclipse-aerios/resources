@@ -35,7 +35,7 @@ https://docs.aerios-project.eu/ -->
 [https://hub.docker.com/u/eclipseaerios](https://hub.docker.com/u/eclipseaerios)
 
 ☸️ Helm chart repository:  
-[https://eclipse-aerios.github.io/resources/charts](https://eclipse-aerios.github.io/resources/charts)
+[https://github.com/eclipse-aerios/resources/tree/main/charts](https://github.com/eclipse-aerios/resources/tree/main/charts)
 
 ☸️ Artifact Hub repository:  
 [https://artifacthub.io/packages/search?org=eclipse-aerios](https://artifacthub.io/packages/search?org=eclipse-aerios)
