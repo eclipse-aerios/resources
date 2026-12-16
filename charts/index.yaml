@@ -3,7 +3,7 @@ entries:
   aerios-k8s-shim:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-16T13:40:44.386567295+02:00"
+    created: "2026-12-16T15:16:20.48137239+02:00"
     description: A Helm chart for deploying an intermediate among aerios and K8s cluster
     digest: d1ebdb7474a6b576e1f34e9f9fc90561deaa2df2a6ddf7be2321f5e9df5f8b70
     name: aerios-k8s-shim
@@ -14,7 +14,7 @@ entries:
   aeros-orchestrator-overlay:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-16T13:40:44.386851649+02:00"
+    created: "2026-12-16T15:16:20.48192104+02:00"
     description: A Helm chart for Kubernetes
     digest: 9ab78ef17d5d2b0dcfa2abff285a8735c0ae12bb845d2dfb6a6df2e288972483
     name: aeros-orchestrator-overlay
@@ -25,7 +25,7 @@ entries:
   api-gateway:
   - apiVersion: v2
     appVersion: 1.7.0
-    created: "2026-12-16T13:40:44.390678725+02:00"
+    created: "2026-12-16T15:16:20.485120401+02:00"
     description: API Gateway for the aeriOS domains
     digest: d814d429152795796f596041b9537d918229a729a7db07c343c7641c1227051d
     keywords:
@@ -42,7 +42,7 @@ entries:
     version: 1.7.0
   - apiVersion: v2
     appVersion: 1.6.0
-    created: "2026-12-16T13:40:44.390120311+02:00"
+    created: "2026-12-16T15:16:20.483520355+02:00"
     description: API Gateway for the aeriOS domains
     digest: d17d7db2f44d8f7f2efccda1a8ccb4852368751b34abe8331757e8736f3a3bad
     keywords:
@@ -60,7 +60,7 @@ entries:
   benchmarking-tool:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-16T13:40:44.390863773+02:00"
+    created: "2026-12-16T15:16:20.485675637+02:00"
     description: A Helm chart for Kubernetes
     digest: 9f6f1c70588d38c477c24261a69907b14ccec9aadfe467e0a027d776df7bc0b8
     name: benchmarking-tool
@@ -71,7 +71,7 @@ entries:
   entrypoint-balancer:
   - apiVersion: v2
     appVersion: 1.3.0
-    created: "2026-12-16T13:40:44.391003524+02:00"
+    created: "2026-12-16T15:16:20.487676095+02:00"
     description: Eclipse aeriOS Entrypoint Balancer
     digest: 24f6e94f395a3fe13d2daa0592dd8c788465aa90384a02639cf25aaec14025f6
     name: entrypoint-balancer
@@ -82,7 +82,7 @@ entries:
   federator:
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-16T13:40:44.391216312+02:00"
+    created: "2026-12-16T15:16:20.489668635+02:00"
     description: aeriOS Federator
     digest: dfb49953fec551ae1dd631cfb96e1ce11329e416c90eaf70e78b2c27b2c6d4ab
     keywords:
@@ -102,7 +102,7 @@ entries:
   hlo-allocator:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-16T13:40:44.391333596+02:00"
+    created: "2026-12-16T15:16:20.49011392+02:00"
     description: A Helm chart for Kubernetes
     digest: b8b1052e48391f59fffc917faabd3afe947b18c5f6893183fd9916171e6ab268
     name: hlo-allocator
@@ -113,7 +113,7 @@ entries:
   hlo-data-aggregator:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-16T13:40:44.391423355+02:00"
+    created: "2026-12-16T15:16:20.490450828+02:00"
     description: A Helm chart for Kubernetes
     digest: 086f7dd71cc0689947f957a3b79ea666f35b67a8a01f890ab20fcec227987c43
     name: hlo-data-aggregator
@@ -124,7 +124,7 @@ entries:
   hlo-deployment-engine:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-16T13:40:44.391534786+02:00"
+    created: "2026-12-16T15:16:20.490797359+02:00"
     description: A Helm chart for Kubernetes
     digest: dbaa62221c8f9eba38a0185a3806e39ad362b2c05e285bf2f844ae66c45f1254
     name: hlo-deployment-engine
@@ -135,7 +135,7 @@ entries:
   hlo-deployments:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-16T13:40:44.392006736+02:00"
+    created: "2026-12-16T15:16:20.492234812+02:00"
     dependencies:
     - condition: local-fe-engine.enabled
       name: local-fe-engine
@@ -155,7 +155,7 @@ entries:
       version: 3.0.0
     description: A Helm chart for Kubernetes installing HLO-frontend, hlo-allocator,
       hlo-allocation-manager, and hlo-data-aggregator
-    digest: 2cedbe5cdc428cc107f73fd6fa07b9c7d267731e998ea6ce5de3d04862c056e0
+    digest: 94e64c87b8143dfbb8f33a368bd59ecef168007189415f38074d01b9237bd08e
     name: hlo-deployments
     type: application
     urls:
@@ -164,7 +164,7 @@ entries:
   hlo-fe-engine:
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-12-16T13:40:44.392095348+02:00"
+    created: "2026-12-16T15:16:20.492562805+02:00"
     description: A Helm chart for Kubernetes
     digest: 3729cacddbd972b9bfc544e1f99647a66d2d32dae7462e0e75e2e97e560f4258
     name: hlo-fe-engine
@@ -175,7 +175,7 @@ entries:
   idm:
   - apiVersion: v2
     appVersion: 2.0.0
-    created: "2026-12-16T13:40:44.392964657+02:00"
+    created: "2026-12-16T15:16:20.495425256+02:00"
     description: Helm chart for the aerios Identity Manager based on Keycloak
     digest: a8375eebf1ff0c8bb44c5743cfe8bd041f9c1c8731cf0d747534a443bfd99bb6
     keywords:
@@ -192,7 +192,7 @@ entries:
     version: 2.0.0
   - apiVersion: v2
     appVersion: 1.1.0
-    created: "2026-12-16T13:40:44.392472788+02:00"
+    created: "2026-12-16T15:16:20.493910145+02:00"
     description: Helm chart for the aerios Identity Manager based on Keycloak
     digest: 6c121388269119028260b298f856578115c5cd2a759a02998f960d246801c4d3
     keywords:
@@ -210,7 +210,7 @@ entries:
   iota:
   - apiVersion: v2
     appVersion: 1.0.2
-    created: "2026-12-16T13:40:44.39351241+02:00"
+    created: "2026-12-16T15:16:20.49716994+02:00"
     description: IOTA tangle Helm chart
     digest: 84ca51ca01f590eedbedddc3ee11f756140d6ee493c471c1c10f00d995e2b9e2
     keywords:
@@ -227,7 +227,7 @@ entries:
   llo-api:
   - apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-16T13:40:44.393745829+02:00"
+    created: "2026-12-16T15:16:20.498046665+02:00"
     description: A Helm chart for the aeriOS LLO API
     digest: 37dfac34b45f312bfd7d67daff5f50ae706e25a63f6073bac8e4ce917325dd7c
     keywords:
@@ -244,7 +244,7 @@ entries:
   llo-docker-operator:
   - apiVersion: v2
     appVersion: 1.1.2
-    created: "2026-12-16T13:40:44.394113719+02:00"
+    created: "2026-12-16T15:16:20.499099836+02:00"
     description: A Helm chart for the K8s Operator of the LLO Docker
     digest: ef6a582beca7349a0a8126688567f26d10a9d93f00d7c0a81c6e7ebbfaf3c0c1
     keywords:
@@ -263,7 +263,7 @@ entries:
   llo-k8s:
   - apiVersion: v2
     appVersion: 1.4.1
-    created: "2026-12-16T13:40:44.394473004+02:00"
+    created: "2026-12-16T15:16:20.500157058+02:00"
     description: A Helm chart for the Operator of the Eclipse aeriOS LLO K8s
     digest: 884ec7acf901bbfdf2473d8e431e5b5b79d0bc2ebedf701b757d31e6b98d73ba
     keywords:
@@ -281,7 +281,7 @@ entries:
   llo-nats:
   - apiVersion: v2
     appVersion: 2.11.4
-    created: "2026-12-16T13:40:44.394749544+02:00"
+    created: "2026-12-16T15:16:20.502073358+02:00"
     description: A Helm chart for the NATS broker used by the aeriOS LLOs
     digest: dcdf02ac65a0925aae44c2289e7739134d2ccc2ca57007548cacc1868e85e39c
     keywords:
@@ -302,7 +302,7 @@ entries:
   management-portal:
   - apiVersion: v2
     appVersion: 1.2.2
-    created: "2026-12-16T13:40:44.395276793+02:00"
+    created: "2026-12-16T15:16:20.503641894+02:00"
     description: aeriOS Management Portal
     digest: 971dc294885154e1e90fbec338fd56e966a97461e908593e29fe2b6e0613d94b
     keywords:
@@ -321,7 +321,7 @@ entries:
   mintaka:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-16T13:40:44.396262599+02:00"
+    created: "2026-12-16T15:16:20.504480679+02:00"
     description: A Helm chart for FIWARE Mintaka
     digest: 2da3d2679e8b5957182b495b3bb66b672d14d2ffa63545171c02916a1d1e92a5
     keywords:
@@ -340,7 +340,7 @@ entries:
     version: 1.0.0
   openfaas2:
   - apiVersion: v2
-    created: "2026-12-16T13:40:44.397636295+02:00"
+    created: "2026-12-16T15:16:20.506821213+02:00"
     description: OpenFaaS - Serverless Functions Made Simple
     digest: 931e32604abd6cbb6830af22b01b9124081207942adc51af132255abb1681eae
     keywords:
@@ -363,7 +363,7 @@ entries:
   openldap-stack-ha:
   - apiVersion: v2
     appVersion: 2.6.4
-    created: "2026-12-16T13:40:44.399813725+02:00"
+    created: "2026-12-16T15:16:20.511568921+02:00"
     dependencies:
     - condition: ltb-passwd.enabled
       name: ltb-passwd
@@ -399,7 +399,7 @@ entries:
   orion-ld:
   - apiVersion: v2
     appVersion: 1.10.0
-    created: "2026-12-16T13:40:44.400543633+02:00"
+    created: "2026-12-16T15:16:20.513813019+02:00"
     description: A Helm chart for FIWARE Orion-LD context broker. The default values
       have been adapted to the needs of the aeriOS project.
     digest: 0da9cd1ef3647b40d246759ef29662ccdc44f3ecccfd8a3aeda3738b908051e8
@@ -435,7 +435,7 @@ entries:
           url: https://helm.sh/docs/intro/install/
     apiVersion: v2
     appVersion: v23.3.1
-    created: "2026-12-16T13:40:44.403856817+02:00"
+    created: "2026-12-16T15:16:20.525129287+02:00"
     dependencies:
     - condition: console.enabled
       name: console
@@ -464,7 +464,7 @@ entries:
   self-awareness:
   - apiVersion: v2
     appVersion: 1.4.4
-    created: "2026-12-16T13:40:44.40439981+02:00"
+    created: "2026-12-16T15:16:20.528541951+02:00"
     description: Self-awareness module of the aeriOS Self-* components
     digest: 4b032480903a3417c2d7c049ee9c3b649a02061c0e5e9332d858ac64220249ca
     keywords:
@@ -480,7 +480,7 @@ entries:
   self-orchestrator:
   - apiVersion: v2
     appVersion: 1.2.0
-    created: "2026-12-16T13:40:44.405497695+02:00"
+    created: "2026-12-16T15:16:20.529102024+02:00"
     description: Self-orchestrator module of the Self-* modules of aeriOS
     digest: b311e848f89df9a007c5116ca6392716478e2ec66fbb420aad39dc4a80d856ef
     keywords:
@@ -495,7 +495,7 @@ entries:
   trustmanager:
   - apiVersion: v2
     appVersion: 1.0.0
-    created: "2026-12-16T13:40:44.405858417+02:00"
+    created: "2026-12-16T15:16:20.529509111+02:00"
     description: 'Helm chart for deploying the Trust Manager system, which integrates
       Orion Broker, self-awareness,  self-security, and self-healing mechanisms to
       calculate trust scores for Infrastructure Elements (IEs)  within a domain. '
@@ -510,4 +510,4 @@ entries:
     urls:
     - https://eclipse-aerios.github.io/resources/charts/trustmanager-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-16T13:40:44.386193923+02:00"
+generated: "2026-12-16T15:16:20.480737987+02:00"
